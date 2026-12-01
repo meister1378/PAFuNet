@@ -56,7 +56,7 @@ clamped at the sequence ends).
 	<img src="img/result_comparison.png" width="90%"/>
 </div>
 
-FLIR-IVSR test sequence 0512, frame 15, x4 zoom of the same region; PSNR is over the full frame.
+FLIR-IVSR test sequence 0512, frame 15, x4 zoom of the same region.
 
 FLIR-IVSR test split (sequences 0510-0644, 3,240 frames), synthetic x4 degradation with one blur/noise level
 per sequence. [BIASRNet](https://github.com/meister1378/BiaSRNet) is trained on the same data.

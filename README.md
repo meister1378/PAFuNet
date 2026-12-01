@@ -21,6 +21,7 @@
 ├── phase_align.py            FFT phase-correlation alignment
 ├── infer.py                  inference CLI
 ├── ckpt_crypto.py            encrypted checkpoint loader
+├── demo/                     input and PAFuNet videos (4 samples)
 └── checkpoints/pafunet.pth.enc
 ```
 
@@ -70,6 +71,17 @@ FLIR-IVSR test split (sequences 0510-0644), x4 zoom of sequence 0512. Same train
 </div>
 
 Added detail is plausible, not guaranteed to be real; not for identification.
+
+## Demo
+
+Left: low-resolution input, right: PAFuNet (x4). First 3 s of each clip; full videos in [`demo/`](demo).
+
+| | |
+|---|---|
+| <img src="img/demo_exp1.gif" width="100%"/> | <img src="img/demo_exp2.gif" width="100%"/> |
+| Sample 1 ([input](demo/exp1_input.mp4) / [PAFuNet](demo/exp1_pafunet.mp4)) | Sample 2 ([input](demo/exp2_input.mp4) / [PAFuNet](demo/exp2_pafunet.mp4)) |
+| <img src="img/demo_irval01.gif" width="100%"/> | <img src="img/demo_irval06.gif" width="100%"/> |
+| Sample 3 ([input](demo/irval01_input.mp4) / [PAFuNet](demo/irval01_pafunet.mp4)) | Sample 4 ([input](demo/irval06_input.mp4) / [PAFuNet](demo/irval06_pafunet.mp4)) |
 
 ## Spatial resolution (MTF)
 

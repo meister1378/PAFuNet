@@ -52,18 +52,17 @@ clamped at the sequence ends).
 
 ## Results
 
-FLIR-IVSR test split (sequences 0510-0644, 3,240 frames), synthetic x4 degradation with one blur/noise level
-per sequence. BIASRNet (same data+recipe) was retrained on the same data with the same loss recipe.
-
 <div align="center">
 	<img src="img/result_comparison.png" width="90%"/>
 </div>
 
+FLIR-IVSR test split (sequences 0510-0644, 3,240 frames), synthetic x4 degradation with one blur/noise level
+per sequence. [BIASRNet](https://github.com/meister1378/BiaSRNet) is trained on the same data.
+
 | | PSNR | LPIPS (lower is better) |
 |---|---|---|
 | Bicubic | 36.85 dB | 0.388 |
-| BIASRNet (public) | 39.06 dB | - |
-| BIASRNet (same data+recipe) | 40.46 dB | 0.175 |
+| BIASRNet | 40.46 dB | 0.175 |
 | **PAFuNet** | 39.82 dB | **0.082** |
 
 | | Value |

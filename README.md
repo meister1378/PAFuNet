@@ -56,6 +56,8 @@ clamped at the sequence ends).
 	<img src="img/result_comparison.png" width="90%"/>
 </div>
 
+FLIR-IVSR test sequence 0512, frame 15, x4 zoom of the same region; PSNR is over the full frame.
+
 FLIR-IVSR test split (sequences 0510-0644, 3,240 frames), synthetic x4 degradation with one blur/noise level
 per sequence. [BIASRNet](https://github.com/meister1378/BiaSRNet) is trained on the same data.
 
@@ -72,13 +74,12 @@ per sequence. [BIASRNet](https://github.com/meister1378/BiaSRNet) is trained on 
 
 ### Vehicles and faces
 
-Object crops from held-out FLIR-IVSR test sequences (PSNR / LPIPS). "PSNR-only" is the same network trained
-without the perceptual and adversarial losses.
+Object crops from held-out FLIR-IVSR test sequences (PSNR / LPIPS).
 
 | | Vehicles | Faces |
 |---|---|---|
-| PSNR-only | 35.98 / 0.179 | 31.92 / 0.103 |
-| **PAFuNet** | **36.64 / 0.065** | 31.71 / **0.066** |
+| BIASRNet | 35.69 / 0.187 | 31.13 / 0.116 |
+| **PAFuNet** | **36.64 / 0.065** | **31.71 / 0.066** |
 
 <div align="center">
 	<img src="img/result_vehicles.png" width="70%"/>
